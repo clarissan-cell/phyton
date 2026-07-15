@@ -1,0 +1,5 @@
+produtos = [("café", 5), ("pão", 3), ("leite", 4)]
+total = 0
+for item,preços in produtos :
+    total += preços
+    print(total) 
